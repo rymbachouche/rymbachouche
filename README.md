@@ -23,7 +23,7 @@ In 2022 I founded **People of Growth**, a go-to-market and venture-building prac
   fact-checking, vendor reviews, weekly unit economics, reporting), connected
   to the tools we use every day
 - **Routing in plain English.** You say what you need; the system picks the skill
-- **Rules that hold.** Team standards load on every request
+- **Rules that show up when they apply.** Team standards load with the request they belong to
 
 **Next:** second brains that founders, solopreneurs and small teams can install
 and use: one brain, with packs for go-to-market, marketing and more.
@@ -34,8 +34,9 @@ Claude Code · MCP connectors · HubSpot · Supermetrics · RevenueCat · Mixpan
 
 ## Projects
 
-- [ai-marketing-os](https://github.com/rymbachouche/ai-marketing-os): a free second
-  brain that does your go-to-market with you when it's just you. My People of Growth
-  GTM programme, turned into AI skills
+- [ai-marketing-os](https://github.com/rymbachouche/ai-marketing-os): a preview of my
+  go-to-market second brain for founders working alone. Four skills run for free: map
+  your business, check your goal adds up, check you're ready for the UAE or Saudi Arabia,
+  and check your page or pitch before a customer sees it
 
 📫 [LinkedIn](https://www.linkedin.com/in/rymbachouche)
