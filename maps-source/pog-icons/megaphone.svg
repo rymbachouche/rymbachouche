@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="141.732" height="141.732" viewBox="0 0 141.732 141.732">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,141.732)" d="M0 141.732H141.732V0H0Z"/>
+</clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="Calque 1">
+<path transform="matrix(1,0,0,-1,9.5724,61.388399)" d="M0 0V-27.908L106.086-52.822V33.271Z" fill="#1552de"/>
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,21.9015,102.448)" d="M0 0C0-4.312-3.496-7.809-7.809-7.809-12.121-7.809-15.617-4.312-15.617 0-15.617 4.312-12.121 7.809-7.809 7.809-3.496 7.809 0 4.312 0 0" fill="#1552de"/>
+<path transform="matrix(1,0,0,-1,117.4264,28.117897)" d="M0 0H12.99V-86.179H0" fill="#1552de"/>
+</g>
+</g>
+</svg>

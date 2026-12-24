@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="141.732" height="141.732" viewBox="0 0 141.732 141.732">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,141.732)" d="M0 141.732H141.732V0H0Z"/>
+</clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="Calque 1">
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,36.4274,29.970498)" d="M0 0C0-5.972-4.842-10.813-10.813-10.813-16.785-10.813-21.627-5.972-21.627 0-21.627 5.972-16.785 10.813-10.813 10.813-4.842 10.813 0 5.972 0 0" fill="#c8ddfc"/>
+<path transform="matrix(1,0,0,-1,36.4274,29.970498)" stroke-width="4" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1552de" d="M0 0C0-5.972-4.842-10.813-10.813-10.813-16.785-10.813-21.627-5.972-21.627 0-21.627 5.972-16.785 10.813-10.813 10.813-4.842 10.813 0 5.972 0 0Z"/>
+<path transform="matrix(1,0,0,-1,92.1832,30.308396)" d="M0 0C0-5.973-4.841-10.813-10.813-10.813-16.785-10.813-21.627-5.973-21.627 0-21.627 5.972-16.785 10.813-10.813 10.813-4.841 10.813 0 5.972 0 0" fill="#1552de"/>
+<path transform="matrix(1,0,0,-1,64.4743,74.913799)" d="M0 0C0-5.972-4.842-10.813-10.813-10.813-16.785-10.813-21.627-5.972-21.627 0-21.627 5.973-16.785 10.813-10.813 10.813-4.842 10.813 0 5.973 0 0" fill="#c8ddfc"/>
+<path transform="matrix(1,0,0,-1,64.4743,74.913799)" stroke-width="4" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1552de" d="M0 0C0-5.972-4.842-10.813-10.813-10.813-16.785-10.813-21.627-5.972-21.627 0-21.627 5.973-16.785 10.813-10.813 10.813-4.842 10.813 0 5.973 0 0Z"/>
+<path transform="matrix(1,0,0,-1,72.5846,120.19409)" d="M0 0C0-5.973-4.842-10.813-10.813-10.813-16.786-10.813-21.627-5.973-21.627 0-21.627 5.972-16.786 10.813-10.813 10.813-4.842 10.813 0 5.972 0 0" fill="#1552de"/>
+<path transform="matrix(1,0,0,-1,127.3268,120.19409)" d="M0 0C0-5.973-4.842-10.813-10.813-10.813-16.785-10.813-21.627-5.973-21.627 0-21.627 5.972-16.785 10.813-10.813 10.813-4.842 10.813 0 5.972 0 0" fill="#c8ddfc"/>
+<path transform="matrix(1,0,0,-1,127.3268,120.19409)" stroke-width="4" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1552de" d="M0 0C0-5.973-4.842-10.813-10.813-10.813-16.785-10.813-21.627-5.973-21.627 0-21.627 5.972-16.785 10.813-10.813 10.813-4.842 10.813 0 5.972 0 0Z"/>
+<path transform="matrix(1,0,0,-1,36.4274,29.970498)" stroke-width="4" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1552de" d="M0 0H36.052"/>
+<path transform="matrix(1,0,0,-1,91.1832,29.308396)" stroke-width="4" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1552de" d="M0 0C0 0 36.33 7.09 36.819-21.275 37.495-60.474-28.709-45.605-28.709-45.605"/>
+<path transform="matrix(1,0,0,-1,43.8473,75.48119)" stroke-width="4" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1552de" d="M0 0C0 0-21.274 2.596-28.709-16.328-28.709-16.328-36.143-42.341-1-45.555L9.11-46.015"/>
+<path transform="matrix(1,0,0,-1,69.5846,120.19409)" stroke-width="4" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1552de" d="M0 0 26.62-.574"/>
+<path transform="matrix(1,0,0,-1,102.4879,119.37869)" d="M0 0-10.267 6.137C-11.155 6.668-12.283 6.028-12.283 4.993V-7.281C-12.283-8.316-11.155-8.956-10.267-8.425L0-2.288C.866-1.771 .866-.518 0 0" fill="#1552df"/>
+</g>
+</g>
+</svg>
