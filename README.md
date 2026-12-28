@@ -26,23 +26,12 @@ Both are AI second brains made of Claude skills, and run in Claude Code. Codex s
 
 Find the first question you can't answer. Start there, even if the pain is further along.
 
-```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 20, "rankSpacing": 24}}}%%
-flowchart TB
-    subgraph A[" "]
-        direction LR
-        G["<b>1. Goal</b><br/>How many months<br/>can you really sell?"] --> M["<b>2. Market</b><br/>Can you pay for a<br/>year with no sale?"] --> C["<b>3. Customer</b><br/>Which ten are<br/>ready to buy now?"] --> O["<b>4. Offer</b><br/>What do they pay<br/>for today instead?"]
-    end
-    subgraph B[" "]
-        direction LR
-        S["<b>5. Message</b><br/>Can a stranger<br/>repeat it?"] --> H["<b>6. Channel</b><br/>Which group do<br/>they already trust?"] --> D["<b>7. Sale</b><br/>Why did the last<br/>three say no?"] --> L["<b>8. Loyalty</b><br/>Who came back<br/>without being asked?"]
-    end
-    A --> B
-    classDef plain fill:none,stroke:#8b949e
-    class G,M,C,O,S,H,D,L plain
-    style A fill:none,stroke:none
-    style B fill:none,stroke:none
-```
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/growth-map-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="images/growth-map-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="images/growth-map-wide-dark.svg">
+  <img src="images/growth-map-wide-light.svg" alt="Map of 8 steps, in order. 1. Goal: How many months can you really sell? 2. Market: Can you pay for a year with no sale? 3. Customer: Which ten are ready to buy now? 4. Offer: What do they pay for today instead? 5. Message: Can a stranger repeat it? 6. Channel: Which group do they already trust? 7. Sale: Why did the last three say no? 8. Loyalty: Who came back without being asked?">
+</picture>
 
 When buyers say no, go back to 3.
 
