@@ -2,20 +2,22 @@
 
 **VP Marketing at [CNTXT AI](https://cntxt.tech). Founder of People of Growth.**
 
-I build marketing and go-to-market (GTM) that run on AI workflows. A person approves what goes out.
+I build marketing and go-to-market (GTM) on AI workflows, with a human in the loop: AI prepares, experts improve, and nothing goes live without approval.
+
+Made for a team of one, or one lead working with freelance experts.
 
 ## How I find what is blocking growth
 
-Find the first question you can't answer. Start there, even if the pain is further along.
+For any business. Answer the questions in order. The first one you can't answer is where to start.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/growth-map-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="images/growth-map-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="images/growth-map-wide-dark.svg">
-  <img src="images/growth-map-wide-light.svg" alt="Map of 8 steps, in order. 1. Goal: How many months can you really sell? 2. Market: Can you pay for a year with no sale? 3. Customer: Which ten are ready to buy now? 4. Offer: What do they pay for today instead? 5. Message: Can a stranger repeat it? 6. Channel: Which group do they already trust? 7. Sale: Why did the last three say no? 8. Loyalty: Who came back without being asked?">
+  <img src="images/growth-map-wide-light.svg" alt="Map of 8 steps, in order. 1. Goal: How many sales do you need, by when? 2. Market: Do enough people pay to solve this? 3. Customer: Who needs it most today? 4. Offer: Why you, not what they use today? 5. Message: Do people get it in one sentence? 6. Channel: Where do your buyers look for this? 7. Sale: Why do interested people not buy? 8. Loyalty: Do customers return or send others?">
 </picture>
 
-When buyers say no, go back to 3.
+Buyers keep saying no? Go back to question 3.
 
 ## Where are you stuck?
 
@@ -47,7 +49,7 @@ The last two are AI second brains: the skills, plus memory and rules that load b
 
 ## About me
 
-I'm a marketing leader who builds. I set up marketing and go-to-market (GTM) to run on AI workflows, what people now call marketing engineering. Many AI marketing tools start by writing. Mine start by asking about the business, and a person approves what goes out.
+I'm a marketing leader who builds. I set up marketing and go-to-market (GTM) to run on AI workflows, what people now call marketing engineering. Many AI marketing tools start by writing. Mine start by asking about the business.
 
 I started in sales, ran a country office with its own P&L, then built marketing teams from zero in Europe and the Gulf. People of Growth has supported 600+ startups across the Middle East, Africa and Europe.
 
