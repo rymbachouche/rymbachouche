@@ -2,25 +2,7 @@
 
 **VP Marketing at [CNTXT AI](https://cntxt.tech). Founder of People of Growth.**
 
-I'm a marketing leader who builds. I set up marketing and go-to-market (GTM) to run on AI workflows, what people now call marketing engineering. Many AI marketing tools start by writing. Mine start by asking about the business, and a person approves what goes out.
-
-I started in sales, ran a country office with its own P&L, then built marketing teams from zero in Europe and the Gulf. People of Growth has supported 600+ startups across the Middle East, Africa and Europe.
-
-**I work on:** go-to-market strategy, market entry, product marketing and AI marketing.
-
-## Where are you stuck?
-
-**"We should be selling more by now."** → [ai-marketing-os](https://github.com/rymbachouche/ai-marketing-os), for founders
-- `/setup` asks up to 10 questions, then gives a first view of what is blocking you
-- `/goal-maths` tells you if your sales goal adds up
-- `/go-abroad` scores 15 areas before you enter a new country. [See it say "not yet"](https://github.com/rymbachouche/ai-marketing-os/blob/main/examples/ai-startup-going-abroad/outputs/go-abroad.md)
-
-**"I am the marketing team."** → [marketing-comms-second-brain](https://github.com/rymbachouche/marketing-comms-second-brain), for a team of one
-- `/marketing-setup` sorts the work: you, AI, an expert, or not now. [Try it in your browser](https://rymbachouche.github.io/marketing-comms-second-brain/)
-- `/claim-check` compares a draft with your approved facts and flags what doesn't match
-- `/expert-review` turns an expert's corrections into rules for the next draft, once you approve them
-
-Both are AI second brains made of Claude skills, and run in Claude Code. Codex support is early. I use a system like this for my own marketing work.
+I build marketing and go-to-market (GTM) that run on AI workflows. A person approves what goes out.
 
 ## How I find what is blocking growth
 
@@ -35,6 +17,25 @@ Find the first question you can't answer. Start there, even if the pain is furth
 
 When buyers say no, go back to 3.
 
+## Where are you stuck?
+
+**"We are launching something."** → [gtm-marketing-skills](https://github.com/rymbachouche/gtm-marketing-skills), 17 free skills, new
+- Say "We are launching X". `launch-plan` finds the first missing step, from the goal to the results
+- `customer` helps you choose who to sell to first, who decides, and ten names to test it on
+- `message-check` and `claim-check` read your page before a buyer does
+
+**"We should be selling more by now."** → [ai-marketing-os](https://github.com/rymbachouche/ai-marketing-os), for founders
+- `/setup` asks up to 10 questions, then gives a first view of what is blocking you
+- `/goal-maths` tells you if your sales goal adds up
+- `/go-abroad` checks 15 areas, and four must-haves, before you enter a new country. [See it say "not yet"](https://github.com/rymbachouche/ai-marketing-os/blob/main/examples/ai-startup-going-abroad/outputs/go-abroad.md)
+
+**"I am the marketing team."** → [marketing-comms-second-brain](https://github.com/rymbachouche/marketing-comms-second-brain), for a team of one
+- `/marketing-setup` sorts the work: you, AI, an expert, or not now. [Try it in your browser](https://rymbachouche.github.io/marketing-comms-second-brain/)
+- `/claim-check` compares a draft with your approved facts and flags what doesn't match
+- `/expert-review` turns an expert's corrections into rules for the next draft, once you approve them
+
+The last two are AI second brains: the skills, plus memory and rules that load by themselves. All three run in Claude Code. Codex support is early. I use a system like this for my own marketing work.
+
 ## What I keep finding
 
 - **The product is often not the problem.** In about two out of three of my coaching reports, the blocker was reach, trust or an unclear message
@@ -43,6 +44,14 @@ When buyers say no, go back to 3.
 <sub>From one-hour sessions with startups. A small sample, and the companies stay private.</sub>
 
 **What I push back on:** cold emails before you know why people buy, AI copy nobody checked, and going abroad to escape a weak home market.
+
+## About me
+
+I'm a marketing leader who builds. I set up marketing and go-to-market (GTM) to run on AI workflows, what people now call marketing engineering. Many AI marketing tools start by writing. Mine start by asking about the business, and a person approves what goes out.
+
+I started in sales, ran a country office with its own P&L, then built marketing teams from zero in Europe and the Gulf. People of Growth has supported 600+ startups across the Middle East, Africa and Europe.
+
+**I work on:** go-to-market strategy, market entry, product marketing and AI marketing.
 
 ## Say hello
 
